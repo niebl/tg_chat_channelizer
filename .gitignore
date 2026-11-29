@@ -1,0 +1,11 @@
+venv
+.venv
+__pycache__/
+*.py[codz]
+*$py.class
+venv/
+.vscode
+.pytest_cache
+cache/
+
+export.json
